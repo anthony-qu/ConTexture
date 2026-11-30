@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+output/
+figures/
+contexture-runs/
+contexture-output/
+build/
+dist/
+_test_discovery/
